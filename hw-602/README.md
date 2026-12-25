@@ -4,7 +4,7 @@
 
 # HW-602 — Planned 6-prop aircraft, never constructed
 
-**Record status:** stub — created 2026-12-25 from alumni recollection. The aircraft was never built, so this unit folder exists to preserve the **plan and parts inventory**. No files or inventory have been added yet.
+**Status:** stub, from alumni recollection (2026-12-25). No files or records yet.
 
 | Quick facts | |
 |---|---|
@@ -40,7 +40,7 @@ No inventory has been recorded yet. Check the [where is everything](https://gith
 - Was there a design/plan document or drawing for HW-602?
 - Why was it never built?
 
-## What should live in this folder once found
+## What to add here
 
 - Parts inventory table (part, quantity, condition, location, source)
 - Any design notes or planned configuration
@@ -49,7 +49,7 @@ No inventory has been recorded yet. Check the [where is everything](https://gith
 
 ## Sources
 
-- 2026-12-25 — Jon Fortney (alumnus), initial recollection. Unverified. See [provenance](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/provenance.md).
+- Jon Fortney (alumnus), 2026-12-25. Initial recollection, unverified. See [provenance](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/provenance.md).
 
 [Handbook](https://github.com/viterbo-hawkworks/hawkworks-handbook) · [Fleet register](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/fleet-register.md) · [How to contribute](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/how-to-contribute.md)
 

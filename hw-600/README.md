@@ -4,7 +4,7 @@
 
 # HW-600 — Early 6-prop HAWK WORKS aircraft
 
-**Record status:** stub — created 2026-12-25 from alumni recollection. No design files, photos, firmware, or build records have been added yet.
+**Status:** stub, from alumni recollection (2026-12-25). No files or records yet.
 
 | Quick facts | |
 |---|---|
@@ -35,7 +35,7 @@ Not yet recorded. See the [fleet register](https://github.com/viterbo-hawkworks/
 - What is the origin of the design? Was it preceded by AV-500?
 - Where is it stored and in what condition?
 
-## What should live in this folder once found
+## What to add here
 
 - Photos of the aircraft (original configuration and after rebuild)
 - Original design files, drawings, BOM, reports/slides
@@ -44,7 +44,7 @@ Not yet recorded. See the [fleet register](https://github.com/viterbo-hawkworks/
 
 ## Sources
 
-- 2026-12-25 — Jon Fortney (alumnus), initial recollection. Unverified. See [provenance](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/provenance.md).
+- Jon Fortney (alumnus), 2026-12-25. Initial recollection, unverified. See [provenance](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/provenance.md).
 
 [Handbook](https://github.com/viterbo-hawkworks/hawkworks-handbook) · [Fleet register](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/fleet-register.md) · [How to contribute](https://github.com/viterbo-hawkworks/hawkworks-handbook/blob/main/docs/how-to-contribute.md)
 
